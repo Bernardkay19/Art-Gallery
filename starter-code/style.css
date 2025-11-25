@@ -1,0 +1,318 @@
+/* -------------------------
+ Global Reset
+-------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #444;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* -------------------------
+  HOME PAGE — TOP SECTION
+-------------------------- */
+
+.top-container {
+  display: flex;
+  max-width: 100%;
+  height: 80vh;
+}
+
+/* LEFT black panel */
+.left-top {
+  width: 30%;
+  background-color: #151515;
+  color: #fff;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-top h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 0.9;
+}
+
+/* HERO image */
+.image-hero {
+  flex: 1;
+  position: relative;
+}
+
+.image-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* RIGHT descriptive text */
+.right-top {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.inner {
+  width: clamp(260px, 40vw, 380px);
+  margin-left: clamp(1rem, 3vw, 3rem);
+}
+
+.inner p {
+  font-size: clamp(1rem, 1.6vw, 1.4rem);
+  line-height: 1.6;
+}
+
+/* Button */
+.btn-style {
+  margin-top: clamp(2rem, 5vw, 5rem);
+  display: flex;
+}
+
+.btn {
+  background: #151515;
+  color: #ffffff;
+  width: clamp(140px, 18vw, 200px);
+  height: 70px;
+  padding-left: 2.5rem;
+  padding-top: 1.2rem;
+  font-size: clamp(1rem, 1.2vw, 1.2rem);
+}
+
+/* Orange arrow box */
+.image-arr-right {
+  width: 50px;
+  height: 70px;
+  background: #d5966c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-right {
+  width: 25px;
+}
+
+.link-style:hover .btn {
+  background-color: #d5966c;
+}
+
+.link-style:hover .image-arr-right {
+  background-color: #151515;
+}
+
+/* -------------------------
+  HOME PAGE — MIDDLE GRID
+-------------------------- */
+
+.middle {
+  width: 70%;
+  margin: clamp(7rem, 12vw, 12rem) auto;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.con-1 {
+  grid-column: 1 / 5;
+  align-self: center;
+}
+
+.con-1 h3 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.con-1 p {
+  margin-top: 1.5rem;
+  font-size: clamp(1rem, 1.5vw, 1.4rem);
+  line-height: 1.6;
+}
+
+/* Images */
+.con-2,
+.con-3,
+.con-4 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.con-2 {
+  grid-column: 5 / 11;
+}
+
+.con-3 {
+  grid-row: 2 / 4;
+  grid-column: 1 / 7;
+}
+
+.con-4 {
+  grid-row: 2 / 3;
+  grid-column: 7 / 11;
+}
+
+/* Black block */
+.con-5 {
+  background-color: #151515;
+  color: #fff;
+  grid-row: 3 / 4;
+  grid-column: 7 / 11;
+  padding: clamp(2rem, 5vw, 4.5rem);
+}
+
+.con-5 h3 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 0.9;
+}
+
+.con-5 p {
+  margin-top: 1.2rem;
+  font-size: clamp(1rem, 1.5vw, 1.3rem);
+  line-height: 1.6;
+}
+
+/* -------------------------
+  HOME FOOTER
+-------------------------- */
+
+footer {
+  background-color: #151515;
+  color: #fff;
+  padding: clamp(2rem, 5vw, 4rem);
+  display: grid;
+  grid-template-columns: 250px 1fr 160px;
+  gap: clamp(1rem, 4vw, 5rem);
+}
+
+footer h4 {
+  font-size: clamp(1.6rem, 2.5vw, 2.4rem);
+  line-height: 1;
+}
+
+footer p {
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.6;
+}
+
+figure {
+  display: flex;
+  gap: 1rem;
+}
+
+/* -------------------------
+  LOCATION PAGE — MAP
+-------------------------- */
+
+.loc-map {
+  position: relative;
+  width: 100%;
+  height: 600px;
+}
+
+.loc-map-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Back button */
+.loc-btn {
+  position: absolute;
+  top: 0;
+  left: 10%;
+  display: flex;
+  align-items: center;
+}
+
+.loc-btn-text {
+  height: 70px;
+  background-color: #151515;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 2rem;
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+}
+
+.loc-image-arr {
+  width: 60px;
+  height: 70px;
+  background-color: #d5966c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loc-image-left {
+  width: 25px;
+}
+
+/* -------------------------
+  LOCATION ABOUT
+-------------------------- */
+
+main {
+  background-color: #151515;
+  color: #fff;
+  display: flex;
+  padding: clamp(2rem, 5vw, 4rem);
+  gap: clamp(2rem, 5vw, 6rem);
+  justify-content: space-between;
+}
+
+.sec-head h3 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  text-transform: uppercase;
+  line-height: 0.9;
+}
+
+.sec-text h3 {
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+  color: #d5966c;
+}
+
+.sec-text p {
+  margin-top: 1rem;
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.6;
+}
+
+/* -------------------------
+  LOCATION FOOTER
+-------------------------- */
+
+.loc-footer {
+  background-color: #d5966c;
+  padding: clamp(2rem, 5vw, 4rem);
+}
+
+.loc-footer div {
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 8rem);
+}
+
+.loc-footer-head {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  line-height: 1;
+}
+
+.loc-footer-about {
+  font-size: clamp(1rem, 1.3vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.loc-footer-fig .footer-icon {
+  filter: brightness(0%);
+}
